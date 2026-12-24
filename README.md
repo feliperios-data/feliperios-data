@@ -6,7 +6,7 @@ Atuo na área e Planejamento Estratégico na Plansul.
 
 Trabalho com análise de dados, automação e estruturação de rotinas usando Excel, SQL (MySQL), Python e HTML. Meu foco é transformar bases operacionais em indicadores confiáveis, consultas limpas e relatórios fáceis de manter.
 
-Com base prática em modelagem de dados e visualização (incluindo Power BI), priorizo clareza, reprodutibilidade e redução de trabalho manual em processos recorrentes.
+Com base prática em modelagem de dados e visualização, priorizo clareza, reprodutibilidade e redução de trabalho manual em processos recorrentes.
 
 </div>
 
