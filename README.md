@@ -26,9 +26,4 @@ Com base prática em modelagem de dados e visualização, priorizo clareza, repr
 
 <br/>
 
-<img
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=feliperios-data&layout=compact&theme=tokyonight&hide_border=true"
-  alt="Most Used Languages"
-/>
-
 </div>
