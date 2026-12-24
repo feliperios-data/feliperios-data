@@ -2,7 +2,7 @@
 
 ### Sobre Felipe Rios 👋
 
-Atuo na área Planejamento Estratégico na Plansul.
+Atuo na área Planejamento Estratégico na Plansul - Planejamento e Consultoria.
 
 Trabalho com análise de dados, automação e estruturação de rotinas usando Excel, SQL (MySQL), Python e HTML. Meu foco é transformar bases operacionais em indicadores confiáveis, consultas limpas e relatórios fáceis de manter.
 
